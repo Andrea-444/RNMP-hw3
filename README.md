@@ -25,7 +25,7 @@ This project implements an offline and online machine learning pipeline using **
 
 ### Other
 - `requirements.txt` – Python dependencies  
-- `HW3-documentation.pdf` – project documentation  
+- `metadata/HW3-documentation.pdf` – project documentation  
 
 --- 
 
